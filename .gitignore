@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.pytest_cache/
+.venv/
+venv/
+outputs/
+results/
+*.npz
+*.csv
+!data/
+!data/*.csv
+.vscode/
+.idea/
+.DS_Store
